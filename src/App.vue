@@ -5,13 +5,12 @@ import HelloWorld from './components/HelloWorld.vue'
 
 <template>
   <header>
-    <img alt="Vue logo" class="logo" src="@/assets/logo.svg" width="125" height="125" />
-
     <div class="wrapper">
-      <HelloWorld msg="You did it!" />
+      <HelloWorld msg="Vue simple CRUD" />
 
       <nav>
         <RouterLink to="/">Home</RouterLink>
+        <RouterLink to="/items/create">Add Item</RouterLink>
         <RouterLink to="/about">About</RouterLink>
       </nav>
     </div>
@@ -24,11 +23,11 @@ import HelloWorld from './components/HelloWorld.vue'
 header {
   line-height: 1.5;
   max-height: 100vh;
-}
-
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 0 1rem;
 }
 
 nav {

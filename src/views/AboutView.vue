@@ -1,6 +1,10 @@
+<script setup lang="ts">
+import TheAbout from '@/components/TheAbout.vue'
+</script>
+
 <template>
   <div class="about">
-    <h1>This is an about page</h1>
+    <TheAbout />
   </div>
 </template>
 
@@ -9,6 +13,9 @@
   .about {
     min-height: 100vh;
     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 auto;
     align-items: center;
   }
 }
